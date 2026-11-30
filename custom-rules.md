@@ -13,19 +13,7 @@
 
 ### 1.1 Apple 官方 AI 网络端点
 
-以下六条直接对应 [Apple 企业网络文档的 Apple Intelligence、Siri 和搜索章节](https://support.apple.com/en-us/101555)。保留共享 CDN 的精确主机名。
-
-```shadowrocket
-# Apple Private Cloud Compute（私有云计算）
-DOMAIN,apple-relay.cloudflare.com,PROXY
-DOMAIN,apple-relay.fastly-edge.com,PROXY
-DOMAIN,cp4.cloudflare.com,PROXY
-# Apple Intelligence 扩展
-DOMAIN,apple-relay.apple.com,PROXY
-# Siri、听写和搜索
-DOMAIN,guzzoni.apple.com,PROXY
-DOMAIN-SUFFIX,smoot.apple.com,PROXY
-```
+Apple Intelligence、Siri 和搜索使用[Apple 与微信直连](#apple-与微信直连)规则。Apple 官方列出的网络端点如下。[Apple 企业网络文档](https://support.apple.com/en-us/101555)
 
 | 域名 | 官方描述 / 覆盖范围 |
 | --- | --- |
@@ -34,11 +22,9 @@ DOMAIN-SUFFIX,smoot.apple.com,PROXY
 | `guzzoni.apple.com` | Siri、听写，TCP 443 |
 | `*.smoot.apple.com` | Siri、Spotlight、查询及多款 Apple 应用的搜索，TCP 443 |
 
-这些主机的连通性要求不等于 Apple 承诺支持任意 HTTP 代理。Shadowrocket 的节点应能传输所需连接；不要对这些流量开启 HTTPS 解密。这里只添加路由规则，不增加 MITM 主机或重写规则。
-
 ### 1.2 ChatGPT、Codex 与 Apple ChatGPT 集成共用规则
 
-以下根据 [OpenAI 官方网络建议](https://help.openai.com/en/articles/9247338) 补充，覆盖 ChatGPT 登录与主要资源，也会影响单独使用 ChatGPT 的流量。它们是兼容补充，不能认定 Siri 每次调用都逐一访问这些主机；Apple 扩展自己的中继已在上一节覆盖。
+以下根据 [OpenAI 官方网络建议](https://help.openai.com/en/articles/9247338) 补充，覆盖 ChatGPT 登录与主要资源，也会影响单独使用 ChatGPT 的流量。它们是兼容补充，不能认定 Siri 每次调用都逐一访问这些主机；Apple 扩展中继和 Apple 登录主机 `humb.apple.com` 走直连。
 
 ```shadowrocket
 DOMAIN-SUFFIX,chatgpt.com,PROXY
@@ -54,25 +40,11 @@ DOMAIN,forwarder.workos.com,PROXY
 DOMAIN,setup.workos.com,PROXY
 DOMAIN,images.workoscdn.com,PROXY
 DOMAIN,workos.imgix.net,PROXY
-DOMAIN,humb.apple.com,PROXY
 ```
 
 `openai.com` 已覆盖 `auth.openai.com`、`auth0.openai.com`、`setup.auth.openai.com`、`ios.chat.openai.com` 等子域名。上述范围没有扩大为整个 `cloudflare.com` 或整个第三方云平台。
 
 Codex 的 ChatGPT 登录、OpenAI API 以及 `chatgpt.com` 上的流式连接复用本组规则；具体说明见第 5 节。不要重复添加 `DOMAIN,api.openai.com,PROXY` 等已被后缀规则覆盖的条目。
-
-### 1.3 可选：Apple 更新及附加组件下载
-
-下面是 Apple 官方列出的更新服务，**默认注释，不启用**。若 AI 一直停留在下载阶段，可结合 Shadowrocket 连接记录逐条启用；官方文档没有将它们全部标注为 AI 模型专用下载域名，不能据此保证修复模型下载。
-
-```shadowrocket
-# DOMAIN,mesu.apple.com,PROXY
-# DOMAIN,gdmf.apple.com,PROXY
-# DOMAIN,gdmf-ados.apple.com,PROXY
-# DOMAIN,gsra.apple.com,PROXY
-# DOMAIN,updates.cdn-apple.com,PROXY
-# DOMAIN,updates-http.cdn-apple.com,PROXY
-```
 
 **可用性限制：** 设备型号、系统版本、语言、购买地区及 Apple 账号地区仍需符合要求。Apple 当前说明：中国大陆购买的支持设备尚不能使用 Apple Intelligence；境外购买设备在中国大陆且账号地区也是中国大陆时也不能使用。代理规则不会改变这些资格条件。参见 [Apple Intelligence 开通说明](https://support.apple.com/en-us/121115)。
 
@@ -534,6 +506,73 @@ IP-CIDR,47.242.186.255/32,DIRECT,no-resolve
 **Shadowrocket 验收：** 手动更新并启用本仓库的 `sr_cnip.conf`，确认“全局路由”为“配置”；退出盈立 App，断开并重新连接 Shadowrocket，再打开行情，避免沿用旧连接。在连接记录中检查行情域名或 IP 是否命中 `DIRECT`。如果仍不可用，临时切到全局“直连”作对照，再恢复“配置”：全局直连可用而配置模式不可用时，需按失败连接的域名 / IP 补充；全局直连也不可用但关闭 Shadowrocket 可用时，仅追加域名无法解释全部问题，应继续检查 DNS 或 VPN 兼容性。
 
 这些是公开页面、脚本及 Android 安装包可确认的地址，不是 iOS 抓包得出的完整交易依赖清单；内置备用线路可能由服务端更新，不能保证仍全部使用。精确 IP 规则会让访问同一 IP 的其他连接也直连，但未扩大到云厂商网段。没有将整个 `myqcloud.com`、`udesk.cn`、`onelink.me` 或共享统计 / 客服平台设为直连。命中 `DIRECT` 后不会因直连失败自动回退到代理。
+
+## Apple 与微信直连
+
+Apple 账户、App Store、iCloud、推送、系统更新、新闻和地图使用直连。Siri、听写、搜索和 Apple 扩展中继由 `apple.com` 覆盖。共享服务按 Apple 专用主机或子域匹配，优先于上游的 Apple News 和 CDN 代理规则。
+
+```shadowrocket
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,apple.cn,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
+DOMAIN-SUFFIX,me.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+DOMAIN-SUFFIX,apple-dns.net,DIRECT
+DOMAIN-SUFFIX,apple-mapkit.com,DIRECT
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+DOMAIN-SUFFIX,apple.news,DIRECT
+DOMAIN-SUFFIX,apple.comscoreresearch.com,DIRECT
+DOMAIN,apple-relay.cloudflare.com,DIRECT
+DOMAIN,apple-relay.fastly-edge.com,DIRECT
+DOMAIN,cp4.cloudflare.com,DIRECT
+DOMAIN-SUFFIX,apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,origin-apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,ls-apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,icloud.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,push-apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,apple-support.akadns.net,DIRECT
+IP-CIDR,17.0.0.0/8,DIRECT,no-resolve
+```
+
+微信消息、公众号、小程序、支付和媒体资源使用以下规则。图片和头像按微信使用的主机匹配。[微信域名参考](https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/WeChat/WeChat.list)
+
+```shadowrocket
+DOMAIN-SUFFIX,weixin.qq.com,DIRECT
+DOMAIN-SUFFIX,wx.qq.com,DIRECT
+DOMAIN-SUFFIX,wxs.qq.com,DIRECT
+DOMAIN,weixin110.qq.com,DIRECT
+DOMAIN-SUFFIX,weixin.com,DIRECT
+DOMAIN-SUFFIX,wechat.com,DIRECT
+DOMAIN-SUFFIX,weixinbridge.com,DIRECT
+DOMAIN-SUFFIX,weixinsxy.com,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN-SUFFIX,serviceweixin.com,DIRECT
+DOMAIN-SUFFIX,wxapp.tc.qq.com,DIRECT
+DOMAIN-SUFFIX,wxaurl.cn,DIRECT
+DOMAIN-SUFFIX,wxmpurl.cn,DIRECT
+DOMAIN-SUFFIX,tenpay.com,DIRECT
+DOMAIN-SUFFIX,wechatpay.cn,DIRECT
+DOMAIN-SUFFIX,wechatpay.com,DIRECT
+DOMAIN-SUFFIX,wechatpay.com.hk,DIRECT
+DOMAIN-SUFFIX,wechatpay-global.com,DIRECT
+DOMAIN-SUFFIX,wx.gtimg.com,DIRECT
+DOMAIN,wx.qlogo.cn,DIRECT
+DOMAIN,thirdwx.qlogo.cn,DIRECT
+DOMAIN,wx.qpic.cn,DIRECT
+DOMAIN,mmbiz.qpic.cn,DIRECT
+DOMAIN,mmbiz.qlogo.cn,DIRECT
+DOMAIN,vweixinf.tc.qq.com,DIRECT
+DOMAIN-SUFFIX,vweixinthumb.tc.qq.com,DIRECT
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT
+```
 
 ## 12. 插件与连接器的范围边界
 

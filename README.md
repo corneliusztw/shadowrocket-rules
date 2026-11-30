@@ -22,7 +22,9 @@ https://raw.githubusercontent.com/corneliusztw/shadowrocket-rules/main/sr_cnip.c
 
 ## 填写自定义规则
 
-已在 [custom-rules.md](custom-rules.md) 分组启用 Apple Intelligence / Siri、ChatGPT / Codex / ChatGPT Health、Claude / Claude Code、Gemini / AI Studio / Code Assist、Meta AI、Google Health / Fitbit、嘉信理财 / thinkorswim 和 TradingView 的代理规则，附有域名用途、官方来源及可选规则。插件覆盖公共通道与安装依赖，第三方授权和自建 MCP 仍按实际服务扩充。
+已在 [custom-rules.md](custom-rules.md) 分组启用 ChatGPT / Codex / ChatGPT Health、Claude / Claude Code、Gemini / AI Studio / Code Assist、Meta AI、Google Health / Fitbit、嘉信理财 / thinkorswim 和 TradingView 的代理规则，附有域名用途、官方来源及可选规则。插件覆盖公共通道与安装依赖，第三方授权和自建 MCP 仍按实际服务扩充。
+
+Apple 服务（含 Apple Intelligence / Siri、iCloud、App Store）和微信常用服务已设为直连，详见 [Apple 与微信直连](custom-rules.md#apple-与微信直连)。
 
 另已添加 SwingVision 自有域名、DNS 已确认的 API / CDN 原始主机及已识别生产存储桶的直连规则，具体覆盖范围、检索证据和上传验证步骤见 [SwingVision 全服务直连](custom-rules.md#10-swingvision-全服务直连)。手机端完整上传域名仍需结合连接记录核实。
 
