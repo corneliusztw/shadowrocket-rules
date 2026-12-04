@@ -1,35 +1,35 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "cec50d048ba4efa76d12e7a994e96aa6649b5cd4",
+  "revision": "498dd40083252d6a1bdb683a7b73e1f074ffc28b",
   "licenseRevision": "a3e81203072fad94597cae674260f3f19d55ee10",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/cec50d048ba4efa76d12e7a994e96aa6649b5cd4/private.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/private.txt",
       "sha256": "49972ad557345dd1abe94a62892f06cbc5b4cef12bf8d7ac5beca454b5de9088"
     },
     {
       "name": "direct",
       "behavior": "domain",
-      "count": 110256,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/cec50d048ba4efa76d12e7a994e96aa6649b5cd4/direct.txt",
-      "sha256": "74bb332aadf21c7c1a8822900b94be5759fe76971a0089c5903c4c2c620a3a7d"
+      "count": 110165,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/direct.txt",
+      "sha256": "4e676012478149343ece65893b3907abc8c84609a118ec6b93239e5e0b53f77d"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/cec50d048ba4efa76d12e7a994e96aa6649b5cd4/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/lancidr.txt",
       "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
-      "count": 9735,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/cec50d048ba4efa76d12e7a994e96aa6649b5cd4/cncidr.txt",
-      "sha256": "faa8d11d2e83bcc779899b07251f024b141acdf628b2dba72f6f50cac4a0364a"
+      "count": 5402,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/cncidr.txt",
+      "sha256": "1c8c6059bbb034536df1cf0d8eb26474465cf4b00e278bab91a9357a9c12349d"
     }
   ]
 }
