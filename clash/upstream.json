@@ -1,34 +1,34 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "498dd40083252d6a1bdb683a7b73e1f074ffc28b",
+  "revision": "7f063f8573cc26a6fec25b71b3168dd1e35ce059",
   "licenseRevision": "a3e81203072fad94597cae674260f3f19d55ee10",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/private.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/7f063f8573cc26a6fec25b71b3168dd1e35ce059/private.txt",
       "sha256": "49972ad557345dd1abe94a62892f06cbc5b4cef12bf8d7ac5beca454b5de9088"
     },
     {
       "name": "direct",
       "behavior": "domain",
       "count": 110165,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/direct.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/7f063f8573cc26a6fec25b71b3168dd1e35ce059/direct.txt",
       "sha256": "4e676012478149343ece65893b3907abc8c84609a118ec6b93239e5e0b53f77d"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/7f063f8573cc26a6fec25b71b3168dd1e35ce059/lancidr.txt",
       "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
       "count": 5402,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/498dd40083252d6a1bdb683a7b73e1f074ffc28b/cncidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/7f063f8573cc26a6fec25b71b3168dd1e35ce059/cncidr.txt",
       "sha256": "1c8c6059bbb034536df1cf0d8eb26474465cf4b00e278bab91a9357a9c12349d"
     }
   ]
