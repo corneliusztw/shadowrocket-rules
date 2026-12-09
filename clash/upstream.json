@@ -1,34 +1,34 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "e40fa050b6f6759b9ab620cd9f1358700fb89d48",
+  "revision": "af1c85c0997249df8c5664c1e9060346d645199b",
   "licenseRevision": "a3e81203072fad94597cae674260f3f19d55ee10",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e40fa050b6f6759b9ab620cd9f1358700fb89d48/private.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/af1c85c0997249df8c5664c1e9060346d645199b/private.txt",
       "sha256": "49972ad557345dd1abe94a62892f06cbc5b4cef12bf8d7ac5beca454b5de9088"
     },
     {
       "name": "direct",
       "behavior": "domain",
-      "count": 109481,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e40fa050b6f6759b9ab620cd9f1358700fb89d48/direct.txt",
-      "sha256": "868d4c5c3cf6f51e084aa079b4ecd45986c0a880162e1dc507dc370bb1b90820"
+      "count": 108802,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/af1c85c0997249df8c5664c1e9060346d645199b/direct.txt",
+      "sha256": "a9cf2b0e5f10abf222677100f63f457f45310f4b82fdca367b528c4335e6834e"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e40fa050b6f6759b9ab620cd9f1358700fb89d48/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/af1c85c0997249df8c5664c1e9060346d645199b/lancidr.txt",
       "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
       "count": 5402,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e40fa050b6f6759b9ab620cd9f1358700fb89d48/cncidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/af1c85c0997249df8c5664c1e9060346d645199b/cncidr.txt",
       "sha256": "1c8c6059bbb034536df1cf0d8eb26474465cf4b00e278bab91a9357a9c12349d"
     }
   ]
