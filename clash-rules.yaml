@@ -1,7 +1,7 @@
 # Generated rules fragment; merge into an existing Clash/Mihomo config.
 # Requires a PROXY policy; contains no nodes or subscription credentials.
 # Source and license: clash/README.md. Custom rules take precedence.
-# Loyalsoldier release revision: 217ecb225239925e6e731c638841bb1dcabac8cd
+# Loyalsoldier release revision: 1feb568f137194b1ed4924f00500e5b5025b48f1
 rule-providers:
   ls-private:
     type: http
