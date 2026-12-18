@@ -1,35 +1,35 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "e249809d45dc9e7da444114422b8a4773e72ac69",
+  "revision": "d8056ffa75ed7a065ac3c0804e5456af3f5d54ee",
   "licenseRevision": "a3e81203072fad94597cae674260f3f19d55ee10",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e249809d45dc9e7da444114422b8a4773e72ac69/private.txt",
-      "sha256": "49972ad557345dd1abe94a62892f06cbc5b4cef12bf8d7ac5beca454b5de9088"
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/d8056ffa75ed7a065ac3c0804e5456af3f5d54ee/private.txt",
+      "sha256": "f20b46983ebd1e1db63a4ee8296cfda07dcfb1cedb63517396c385c960fff7ac"
     },
     {
       "name": "direct",
       "behavior": "domain",
-      "count": 108652,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e249809d45dc9e7da444114422b8a4773e72ac69/direct.txt",
-      "sha256": "9ebef0c9c74df11be3fb33d05f7c329578e31e362cf38e27ed8d6cf69fc57abe"
+      "count": 108322,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/d8056ffa75ed7a065ac3c0804e5456af3f5d54ee/direct.txt",
+      "sha256": "0e0819163c3bf076ee531c223386b41e61388339edea1b43947bd2f27c27297c"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e249809d45dc9e7da444114422b8a4773e72ac69/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/d8056ffa75ed7a065ac3c0804e5456af3f5d54ee/lancidr.txt",
       "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
-      "count": 5431,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/e249809d45dc9e7da444114422b8a4773e72ac69/cncidr.txt",
-      "sha256": "6994927dd18926b9be29b2f42f4952f748e42686d9a546909acc41a89278fb31"
+      "count": 5427,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/d8056ffa75ed7a065ac3c0804e5456af3f5d54ee/cncidr.txt",
+      "sha256": "f13cb031d35ecdc00ee5306e1631ed60b213053cc28646e4f229362c99e075a7"
     }
   ]
 }
