@@ -1,34 +1,34 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "5225aae3d75af52a2ae359eb7385d9967000900e",
+  "revision": "b29f9d899d56cb7f1bc5b5009960873cca5cca8c",
   "licenseRevision": "a3e81203072fad94597cae674260f3f19d55ee10",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/5225aae3d75af52a2ae359eb7385d9967000900e/private.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/private.txt",
       "sha256": "f20b46983ebd1e1db63a4ee8296cfda07dcfb1cedb63517396c385c960fff7ac"
     },
     {
       "name": "direct",
       "behavior": "domain",
-      "count": 108295,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/5225aae3d75af52a2ae359eb7385d9967000900e/direct.txt",
-      "sha256": "80cd708c403cc8400fbc08843a9d7d374fa88fd073f9ef6bbaab23b34affe06d"
+      "count": 108202,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/direct.txt",
+      "sha256": "974c1821dc2bb4dbed212e0710f011fa3e527550ef69f5987519e3948717a8f4"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/5225aae3d75af52a2ae359eb7385d9967000900e/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/lancidr.txt",
       "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
       "count": 5427,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/5225aae3d75af52a2ae359eb7385d9967000900e/cncidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/cncidr.txt",
       "sha256": "f13cb031d35ecdc00ee5306e1631ed60b213053cc28646e4f229362c99e075a7"
     }
   ]
