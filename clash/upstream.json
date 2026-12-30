@@ -1,34 +1,34 @@
 {
   "repository": "https://github.com/Loyalsoldier/clash-rules.git",
-  "revision": "14a06f47d027aa97cf607fd0bb60642b71d372ee",
-  "licenseRevision": "31e792b87e408040e8d8492d825fc35e9df6ef06",
+  "revision": "c3a755d47a8760e5a1b767479f5c741a9fbe60c2",
+  "licenseRevision": "1115d8c2adf5b6b8835b2a6cbefc75968ffba6d7",
   "files": [
     {
       "name": "private",
       "behavior": "domain",
       "count": 132,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/14a06f47d027aa97cf607fd0bb60642b71d372ee/private.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/c3a755d47a8760e5a1b767479f5c741a9fbe60c2/private.txt",
       "sha256": "cf90beec68da49318d2c94b5ccf1cc68b12dad979cc0bbec3ba5afb0b16ebd3a"
     },
     {
       "name": "direct",
       "behavior": "domain",
-      "count": 108591,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/14a06f47d027aa97cf607fd0bb60642b71d372ee/direct.txt",
-      "sha256": "c314679e3de7af31f5468c5cdcda60fa83376cfacf135845a130e941ce819c29"
+      "count": 108606,
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/c3a755d47a8760e5a1b767479f5c741a9fbe60c2/direct.txt",
+      "sha256": "af3df08e95bc1cd4142632e31ae463a696646c2fe96705e3aacda662bdb1a3ad"
     },
     {
       "name": "lancidr",
       "behavior": "ipcidr",
       "count": 28,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/14a06f47d027aa97cf607fd0bb60642b71d372ee/lancidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/c3a755d47a8760e5a1b767479f5c741a9fbe60c2/lancidr.txt",
       "sha256": "632b1022de09ee4829bdb3271a3d843c913b844e90596376669124d0cdbad55a"
     },
     {
       "name": "cncidr",
       "behavior": "ipcidr",
       "count": 5404,
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/14a06f47d027aa97cf607fd0bb60642b71d372ee/cncidr.txt",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/c3a755d47a8760e5a1b767479f5c741a9fbe60c2/cncidr.txt",
       "sha256": "eddef7d5417f8cbd08e1fce4845f90c1d5e8e40e402d616af452be410590cad9"
     }
   ]
